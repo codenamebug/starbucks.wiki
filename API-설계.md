@@ -1,3 +1,14 @@
+### 메인 페이지
+`GET /api/main`
+
+Respose Body
+
+```json
+{ 
+  "mainImages" : 
+     ["image링크", "image링크"]
+}
+```
 
 ---
 ### 상품조회
