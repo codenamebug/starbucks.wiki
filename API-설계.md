@@ -7,7 +7,7 @@
 - MERCHANDISE
 - FOOD
 
-**GET /api/products?name={coffee,card,merchandise,food}**
+`GET /api/products?name={coffee,card,merchandise,food}`
 
 Response Body
 
