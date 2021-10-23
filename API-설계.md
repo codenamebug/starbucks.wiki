@@ -18,7 +18,8 @@ Respose Body
 - MERCHANDISE
 - FOOD
 
-`GET /api/{coffees,cards,foods,merchandises}
+`GET /api/{coffees,cards,foods,merchandises} `   
+`url = https://b9b568de-8e10-4ed6-9472-98aa10a75efe.mock.pstmn.io`
 
 Response Body
 
