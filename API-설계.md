@@ -18,7 +18,7 @@ Respose Body
 - MERCHANDISE(mug,glass)
 - FOOD
 
-`GET /api/{coffees,cards,foods,merchandises}/{각 메뉴의 타입}`
+`GET /api/{coffees,cards,foods,merchandises}?type={각메뉴타입}`
 
 Response Body
 
