@@ -13,12 +13,12 @@ Respose Body
 ---
 ### 상품조회
 
-- COFFEE (coldBrew,espresso)
+- COFFEE 
 - CARD
-- MERCHANDISE(mug,glass)
+- MERCHANDISE
 - FOOD
 
-`GET /api/{coffees,cards,foods,merchandises}?type={각메뉴타입}`
+`GET /api/{coffees,cards,foods,merchandises}
 
 Response Body
 
