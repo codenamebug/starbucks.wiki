@@ -38,7 +38,7 @@ Response Body
             }
         ]
        },
-       {"esspresso" : [}}
+       {"esspresso" : []}
     ]
 }
 ```
