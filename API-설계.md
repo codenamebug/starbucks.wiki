@@ -13,18 +13,18 @@ Respose Body
 ---
 ### 상품조회
 
-- COFFEE
+- COFFEE (coldBrew,espresso)
 - CARD
-- MERCHANDISE
+- MERCHANDISE(mug,glass)
 - FOOD
 
-`GET /api/products?name={coffee,card,merchandise,food}`
+`GET /api/{coffees,cards,foods,merchandises}/{각 메뉴의 타입}`
 
 Response Body
 
 ```json
 {
-    "products":[
+    "coffees":[
         {
             "id" : 1,
             "name" : "아메리카노",
