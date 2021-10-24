@@ -127,7 +127,7 @@ Response Body
 ## 수정 필요
 ```json
 {
-    "categories": [
+    "products": [
         {
             "type": "coffee",
             "subcategories": [
@@ -188,7 +188,7 @@ Response Body
 ```
 ```json
 {
-    "categories": [
+    "products": [
         {
             "type": "merchandises",
             "subcategories": [
