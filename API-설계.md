@@ -125,6 +125,7 @@ Response Body
 ```
 ---
 ## 수정 필요
+`GET /api/products?category = {coffee,card,food,merchandise}`  
 ```json
 {
     "products": [
@@ -190,7 +191,7 @@ Response Body
 {
     "products": [
         {
-            "type": "merchandises",
+            "type": "merchandise",
             "subcategories": [
                 {
                     "type": "mug",
