@@ -186,6 +186,67 @@ Response Body
     ]
 }
 ```
+```json
+{
+    "categories": [
+        {
+            "type": "merchandises",
+            "subcategories": [
+                {
+                    "type": "mug",
+                    "products": [
+                        {
+                            "id": 9,
+                            "name": "21 매직할로윈 체크 야광 머그 355ml",
+                            "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2021/10/%5B9300000003358%5D_20211005142001101.jpg"
+                        },
+                        {
+                            "id": 10,
+                            "name": "21 할로윈 캣 머그 296ml",
+                            "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2021/10/%5B11126831%5D_20211005140157870.jpg"
+                        },
+                        {
+                            "id": 11,
+                            "name": "21 할로윈 캣 야광 머그 355ml",
+                            "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2021/10/%5B11126832%5D_20211005140310571.jpg"
+                        },
+                        {
+                            "id": 12,
+                            "name": "21 할로윈 캣 펌킨 머그 355ml",
+                            "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2021/10/%5B11126830%5D_20211005135359689.jpg"
+                        }
+                    ]
+                },
+                {
+                    "type": "glass",
+                    "products": [
+                        {
+                            "id": 13,
+                            "name": "21 매직할로윈 골드캐슬 시온 글라스 580ml",
+                            "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2021/10/%5B9300000003359%5D_20211005142051672.jpg"
+                        },
+                        {
+                            "id": 14,
+                            "name": "21 매직할로윈 펌킨 글라스 콜드컵 355ml",
+                            "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2021/10/%5B9300000003360%5D_20211005142144473.jpg"
+                        },
+                        {
+                            "id": 15,
+                            "name": "21 할로윈 고스트 더블월 글라스 237ml",
+                            "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2021/10/%5B11126833%5D_20211005140422715.jpg"
+                        },
+                        {
+                            "id": 16,
+                            "name": "오로라 글라스 콜드컵 473ml",
+                            "image": "https://image.istarbucks.co.kr/upload/store/skuimg/2019/10/%5B9300000001773%5D_20191016143459371.jpg"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
+```
 
 
 
